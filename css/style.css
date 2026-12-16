@@ -325,7 +325,7 @@ body::before {
   padding: 8rem 0 10rem;
   background: #040406;
   border-top: 1px solid rgba(255, 255, 255, 0.03);
-  overflow: hidden;
+  overflow: clip;
 }
 
 .work::after {
@@ -895,6 +895,8 @@ body::before {
 
 /* ---------- Interactive Web Showcase (gestalter.pages.dev style) ---------- */
 .web-split {
+  position: relative;
+  z-index: 3;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
   gap: clamp(2.5rem, 5vw, 5rem);
